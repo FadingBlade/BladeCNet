@@ -57,18 +57,6 @@ Public IP info is fetched from [ip-api.com](http://ip-api.com) — free, no API 
 
 ---
 
----
-
----
-
----
-
-
-
----
-
----
-
 <div align="center">
 
 **FADINGBLADE · SOFTWARE**
