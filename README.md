@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**FADING BLADE · SOFTWARE**
+**FADINGBLADE · SOFTWARE**
 
 [Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BladeCNet) · [Report an issue](https://github.com/FadingBlade/BladeCNet/issues)
 
@@ -65,7 +65,7 @@ Public IP info is fetched from [ip-api.com](http://ip-api.com) — free, no API 
 
 <div align="center">
 
-**FADING BLADE · SOFTWARE**
+**FADINGBLADE · SOFTWARE**
 
 [Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
@@ -75,7 +75,7 @@ Public IP info is fetched from [ip-api.com](http://ip-api.com) — free, no API 
 
 <div align="center">
 
-**FADING BLADE · SOFTWARE**
+**FADINGBLADE · SOFTWARE**
 
 [Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
