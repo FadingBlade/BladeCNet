@@ -10,7 +10,7 @@
 
 ---
 
-A terminal-based network diagnostics dashboard for device discovery, interfaces, bandwidth, IP information, and listening ports.
+AA terminal-based network diagnostics dashboard for device discovery, interfaces, bandwidth, IP information, and listening ports.
 
 ---
 
@@ -54,6 +54,8 @@ Public IP info is fetched from [ip-api.com](http://ip-api.com) — free, no API 
 **Windows:** Delete `%USERPROFILE%\.BladeCNet` and remove it from PATH in System Settings.
 
 (Or just run `cnet uninstall`)
+
+---
 
 ---
 
