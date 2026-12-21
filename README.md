@@ -1,4 +1,4 @@
-# BladeNetworkConsole (BladeCNet)
+# BladeNetworkConsole
 
 <div align="center">
 
