@@ -1,4 +1,4 @@
-# Blade Network Console (BladeCNet)
+# BladeNetworkConsole (BladeCNet)
 
 <div align="center">
 
@@ -10,9 +10,7 @@
 
 ---
 
-AA terminal-based network diagnostics dashboard for device discovery, interfaces, bandwidth, IP information, and listening ports.
-
----
+A terminal-based network diagnostics dashboard for device discovery, interfaces, bandwidth, IP information, and listening ports.
 
 ## Commands
 ```
@@ -63,10 +61,12 @@ Public IP info is fetched from [ip-api.com](http://ip-api.com) — free, no API 
 
 ---
 
+---
+
 <div align="center">
 
-**A Fading Blade project**
+**FADING BLADE · SOFTWARE**
 
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+[Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
 </div>
