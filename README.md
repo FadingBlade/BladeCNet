@@ -10,6 +10,16 @@
 
 ---
 
+<div align="center">
+
+**FADING BLADE · SOFTWARE**
+
+[Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BladeCNet) · [Report an issue](https://github.com/FadingBlade/BladeCNet/issues)
+
+</div>
+
+---
+
 Local terminal network dashboard.
 ## Install
 **Linux / macOS:**
@@ -64,6 +74,17 @@ Public IP info is fetched from [ip-api.com](http://ip-api.com) — free, no API 
 **Windows:** Delete `%USERPROFILE%\.BladeCNet` and remove it from PATH in System Settings.
 
 (Or just run `cnet uninstall`)
+
+
+---
+
+<div align="center">
+
+**A Fading Blade project**
+
+[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+
+</div>
 
 
 ---
