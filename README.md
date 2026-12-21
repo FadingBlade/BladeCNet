@@ -10,16 +10,6 @@
 
 ---
 
-<div align="center">
-
-**FADING BLADE · SOFTWARE**
-
-[Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BladeCNet) · [Report an issue](https://github.com/FadingBlade/BladeCNet/issues)
-
-</div>
-
----
-
 Local terminal network dashboard.
 ## Install
 **Linux / macOS:**
