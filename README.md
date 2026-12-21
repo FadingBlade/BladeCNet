@@ -1,4 +1,4 @@
-# BladeCNet
+# Blade Network Console (BladeCNet)
 
 <div align="center">
 
@@ -10,17 +10,7 @@
 
 ---
 
-Local terminal network dashboard.
-## Install
-**Linux / macOS:**
-```sh
-curl -fsSL https://raw.githubusercontent.com/FadingBlade/BladeCNet/main/install.sh | sh
-```
-**Windows PowerShell:**
-```powershell
-irm https://raw.githubusercontent.com/FadingBlade/BladeCNet/main/install.ps1 | iex
-```
-The installer detects your OS and installs Python and psutil if needed and adds the `cnet` command to your PATH.
+A terminal-based network diagnostics dashboard for device discovery, interfaces, bandwidth, IP information, and listening ports.
 
 ---
 
@@ -65,17 +55,9 @@ Public IP info is fetched from [ip-api.com](http://ip-api.com) — free, no API 
 
 (Or just run `cnet uninstall`)
 
-
 ---
 
-<div align="center">
-
-**A Fading Blade project**
-
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
-
-</div>
-
+---
 
 ---
 
